@@ -14,7 +14,7 @@ Linux
 --------------------------
 
 From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu) and install openocd (write "sudo apt-get install openocd")
-- install an arm compiler ("sudo apt-get install gcc-arm-none-eabi")
+
 - install the debugger ("sudo apt-get install gdb-arm-none-eabi")
 - install git (the same way, sudo apt-get...)
 - install openocd
