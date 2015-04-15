@@ -24,3 +24,37 @@ From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu)
 - install eclipse arm plugin http://gnuarmeclipse.livius.net/blog/plugins-install/
 
 ST cube drivers: - download and extract STM32cubeF4 http://www.st.com/web/en/catalog/tools/PF259243#
+
+
+---------------------------------------
+
+
+=================================
+toolchain setup for stm32/nucleo
+=================================
+
+
+openocd setup
+==============
+
+We need to use openocd-0.9 because the 0.8 version does not support the nucleo board yet.
+To download, compile and install do the following:
+
+- make a openocd directory, cd to it
+- do git clone git://git.code.sf.net/p/openocd/code openocd-code
+- install libtool (sudo apt-get install libtool)
+- install autotools (sudo apt-get install autoconf)
+- install libusb (sudo apt-get install libusb-1.0-0-dev)
+- run ./configure --verbose --enable-maintainer-mode --enable-stlink
+- run make
+- run sudo make install
+
+- test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
+
+openocd programming
+==========================
+
+sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program <compiled elf file> verify reset exit"
+
+
+
