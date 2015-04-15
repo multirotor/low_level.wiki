@@ -25,6 +25,22 @@ From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu)
 
 ST cube drivers: - download and extract STM32cubeF4 http://www.st.com/web/en/catalog/tools/PF259243#
 
+gcc-arm-none-eabi
+-----------------------
+
+Step1: Inside Ubuntu, open a terminal and input
+       "sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded"
+
+Step2: Continue to input
+       "sudo apt-get update"
+
+Step3: Continue to input to install toolchain
+       "sudo apt-get install gcc-arm-none-eabi"
+
+Copied from:
+https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded
+
+
 openocd setup
 -----------------------------
 
