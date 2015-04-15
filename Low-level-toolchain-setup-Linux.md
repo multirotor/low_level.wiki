@@ -3,7 +3,7 @@ Low level toolchain setup
 ============================
 
 Windows and VirtualBox
-=======================
+--------------------------
 
 If you only have a Windows OS: - follow e.g. this guide: http://www.psychocats.net/ubuntu/virtualbox
 - when you get to the hard disk creation dialog, pick "fixed size" and assign around 20GB instead of default 8GB. (8GB is not really enough for (K)Ubuntu.
@@ -11,7 +11,7 @@ If you only have a Windows OS: - follow e.g. this guide: http://www.psychocats.n
 - go to next chapter
 
 Linux
-=======================
+--------------------------
 
 From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu) and install openocd (write "sudo apt-get install openocd")
 - install an arm compiler ("sudo apt-get install gcc-arm-none-eabi")
@@ -25,17 +25,8 @@ From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu)
 
 ST cube drivers: - download and extract STM32cubeF4 http://www.st.com/web/en/catalog/tools/PF259243#
 
-
----------------------------------------
-
-
-=================================
-toolchain setup for stm32/nucleo
-=================================
-
-
 openocd setup
-==============
+-----------------------------
 
 We need to use openocd-0.9 because the 0.8 version does not support the nucleo board yet.
 To download, compile and install do the following:
@@ -52,7 +43,7 @@ To download, compile and install do the following:
 - test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
 openocd programming
-==========================
+-------------------------
 
 sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program <compiled elf file> verify reset exit"
 
