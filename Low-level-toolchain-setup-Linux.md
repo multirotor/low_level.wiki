@@ -1,17 +1,17 @@
-To make things easier for the low-level development, we thought of giving everybody a zipped VirtualBox VM on a USB stick. The VM should be based on Linux and have everything preinstalled, including all tools needed for "Hello World" in C running on the Nucleo board.
+============================
+Low level toolchain setup
+============================
 
-I prepared everything including the Hello World code, but in the end I failed becuase it took over one hour to put the 20GB virtual box hard drive onto the USB stick.
-
-Yesterday we tried instead of installing everything "manually", and it worked relatively well for Leith and Amir.
-It takes only around 30 minutes to install everything.
-
-So here are the instruction to set up the toolchain manually. You could do that either on your own PC at home or on a AF laptop.
-
-##################
+Windows and VirtualBox
+=======================
 
 If you only have a Windows OS: - follow e.g. this guide: http://www.psychocats.net/ubuntu/virtualbox
 - when you get to the hard disk creation dialog, pick "fixed size" and assign around 20GB instead of default 8GB. (8GB is not really enough for (K)Ubuntu.
 - start the VM
+- go to next chapter
+
+Linux
+=======================
 
 From the VM or if you already run Linux: - open a console ("Konsole" in Kubuntu) and install openocd (write "sudo apt-get install openocd")
 - install an arm compiler ("sudo apt-get install gcc-arm-none-eabi")
